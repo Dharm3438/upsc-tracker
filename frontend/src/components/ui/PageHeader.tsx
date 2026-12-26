@@ -74,7 +74,7 @@ export function PageHeader({
           {subtitle && <p className="pt-1.5 max-w-prose text-sm text-muted">{subtitle}</p>}
           {meta && <div className="flex flex-wrap items-center gap-2 pt-2.5">{meta}</div>}
         </div>
-        {actions && <div className="flex shrink-0 flex-wrap items-center gap-2">{actions}</div>}
+        {actions && <div className="flex max-w-full shrink-0 flex-wrap items-center gap-2">{actions}</div>}
       </div>
     </header>
   )
