@@ -154,7 +154,7 @@ function IconButton({
   onClick: () => void
 }) {
   return (
-    <Tooltip label={label}>
+    <Tooltip label={label} align="end">
       <button type="button" aria-label={label} onClick={onClick} className={ICON_BUTTON}>
         <Icon size={17} strokeWidth={1.8} />
       </button>
